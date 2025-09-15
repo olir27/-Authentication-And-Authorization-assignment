@@ -1,0 +1,24 @@
+.body1{
+    background-color: rgb(252, 246, 246);
+    font-family: sans-serif;
+     padding-bottom: 200px;
+
+}
+
+.formm{
+    background-color: white;
+   margin-left: 700px;
+   margin-right: 700px;
+   padding-top: 25px;
+   padding-bottom: 25px;
+   padding-left: 20px;
+   border-radius: 10px;
+}
+.name{
+     margin-top: 10px;
+     margin-bottom: 20px;
+}
+.password{
+    margin-top: 10px;
+     margin-bottom: 20px;
+}
